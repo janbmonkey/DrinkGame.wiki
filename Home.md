@@ -15,3 +15,7 @@ Make your own stack, share, connect remote
 - Typescript
 
 https://www.youtube.com/watch?v=dhpjjAxKbHE
+
+# Getting Started
+`cd drinkfee`
+`yarn start`
