@@ -13,3 +13,5 @@ Make your own stack, share, connect remote
 - Expo
 - React Native
 - Typescript
+
+https://www.youtube.com/watch?v=dhpjjAxKbHE
