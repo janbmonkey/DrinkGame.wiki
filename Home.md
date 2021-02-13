@@ -10,7 +10,8 @@ Make your own stack, share, connect remote
 # Tech Stack
 
 ## FE
-- Expo
+- nodejs 12.9.0
+- expo 4.1.4
 - React Native
 - Typescript
 
