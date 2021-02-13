@@ -6,3 +6,10 @@ Project shall make you drunk .. from life.
 _Socialize, Talk, Connect_
 
 Make your own stack, share, connect remote
+
+# Tech Stack
+
+## FE
+- Expo
+- React Native
+- Typescript
